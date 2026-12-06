@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RESOURCE version="1.1" xmlns="http://www.scei.co.jp/bn/2002/">
+	<SCRIPT id="main" src="pkgmenu.amx" type="binary/small" />
+	<TEXT id="title">PKG Catalog</TEXT>
+	<TEXT id="empty">No packages yet</TEXT>
+	<ITEM_LIST>
+		<ITEM id="0">
+			<NAME>wLaunchELF R3Z</NAME>
+			<IMAGE>img/LAUNCHELF.png</IMAGE>
+			<INFO>
+				<LINE s="1">wLaunchELF R3Z</LINE>
+				<LINE s="2">LAUNCHELF · 1.0 MB</LINE>
+				<LINE s="2">2026-10-17 · saildot4k</LINE>
+				<LINE s="2">Utility</LINE>
+				<LINE>File manager and ELF</LINE>
+				<LINE>launcher for memory cards,</LINE>
+				<LINE>USB, MMCE and HDD.</LINE>
+				<LINE>Version 4.80, AFL-2.0.</LINE>
+			</INFO>
+			<DNAS_Download_nokey
+				ver="1.00"
+				type="CONTENT"
+				title="wLaunchELF R3Z"
+				title_id="LAUNCHELF"
+				title_sub_id="B1;LAUNCHELF:D1;LAUNCHELF"
+				dldata_size="1048576"
+				inst_size="524288"
+				content_type="PS2HDD"
+				pat_name="PP.LAUNCHELF.LOCAL.WLER3Z"
+				pat_size="8"
+				inst_alloc_type="NORMAL"
+				do_id=""
+				application_name="wLaunchELF R3Z"
+				jump_flag="boot"
+				id="dl0"
+				thumbnail_image="img/LAUNCHELF.png"
+				nextref="pkgmenu.xml"
+				cref="pkg/LAUNCHELF.pkg" />
+		</ITEM>
+		<ITEM id="1">
+			<NAME>Catan (Trial)</NAME>
+			<INFO>
+				<LINE s="1">Catan (Trial)</LINE>
+				<LINE s="2">BLJA-00001 · 2003-09-05</LINE>
+				<LINE s="2">CAPCOM CO.,LTD. · Brain sport</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>A hexagonal map that changes</LINE>
+				<LINE>every game.</LINE>
+				<LINE>Simple rules, deep strategy.</LINE>
+				<LINE>Version 1.08.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="2">
+			<NAME>pop'n puzzledama</NAME>
+			<INFO>
+				<LINE s="1">pop'n puzzledama</LINE>
+				<LINE s="2">BLJA-00002 · Konami · Puzzle</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Puzzle game from the Konami</LINE>
+				<LINE>channel.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="3">
+			<NAME>Puzzle-dama Online</NAME>
+			<INFO>
+				<LINE s="1">pop'n Taisen</LINE>
+				<LINE s="1">Puzzle-dama Online</LINE>
+				<LINE s="2">BLJA-00010 · 2004-03-04</LINE>
+				<LINE s="2">Konami · Puzzle</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Online versus puzzle game.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="4">
+			<NAME>Bomberman Online</NAME>
+			<INFO>
+				<LINE s="1">Bomberman Online</LINE>
+				<LINE s="2">BLJA-00003 · 2003-11-17</LINE>
+				<LINE s="2">HUDSON · Action</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>The Bomberman battle loved</LINE>
+				<LINE>for its simple play, now as</LINE>
+				<LINE>online matches.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="5">
+			<NAME>Mojipittan Trial</NAME>
+			<INFO>
+				<LINE s="1">Kotoba no Puzzle:</LINE>
+				<LINE s="1">Mojipittan (Trial)</LINE>
+				<LINE s="2">BLJA-00011 · 2004-05-17</LINE>
+				<LINE s="2">NAMCO LIMITED · Word puzzle</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Trial: build words from kana</LINE>
+				<LINE>syllables.</LINE>
+				<LINE>Namco channel, July 2004.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="6">
+			<NAME>Nobunaga Test World</NAME>
+			<INFO>
+				<LINE s="1">Nobunaga's Ambition</LINE>
+				<LINE s="1">Online for Test World</LINE>
+				<LINE s="2">BLJA-00013 · 2004-07-21</LINE>
+				<LINE s="2">KOEI Co.,Ltd. · Online RPG</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Test world: planned changes</LINE>
+				<LINE>are applied here first,</LINE>
+				<LINE>before the regular worlds.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="7">
+			<NAME>Bishi Bashi 3 Trial</NAME>
+			<INFO>
+				<LINE s="1">Bishi Bashi Special 3:</LINE>
+				<LINE s="1">Step Champ (Trial)</LINE>
+				<LINE s="2">SLBB-00001 · Konami</LINE>
+				<LINE s="2">Mini-games</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Trial of the mini-game</LINE>
+				<LINE>collection.</LINE>
+				<LINE>From the Konami channel.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="8">
+			<NAME>Minna no Golf (beta)</NAME>
+			<INFO>
+				<LINE s="1">Minna no Golf Online</LINE>
+				<LINE s="1">(beta)</LINE>
+				<LINE s="2">SLBB-90001 · SCEJ · Golf</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Beta test of the online golf</LINE>
+				<LINE>game.</LINE>
+			</INFO>
+		</ITEM>
+		<ITEM id="9">
+			<NAME>Nobunaga Online</NAME>
+			<INFO>
+				<LINE s="1">Nobunaga's Ambition</LINE>
+				<LINE s="1">Online (Trial)</LINE>
+				<LINE s="2">SLPM-65197 · 2003-06-12</LINE>
+				<LINE s="2">KOEI Co.,Ltd. · Online RPG</LINE>
+				<LINE s="3">Package not available yet</LINE>
+				<LINE>Koei's first server-based</LINE>
+				<LINE>online RPG, set in Sengoku</LINE>
+				<LINE>Japan.</LINE>
+				<LINE>Trial online installer.</LINE>
+			</INFO>
+		</ITEM>
+	</ITEM_LIST>
+</RESOURCE>
